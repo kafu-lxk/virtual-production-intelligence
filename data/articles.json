@@ -1,5 +1,771 @@
 [
   {
+    "title": "Orbital Studios Grows Chicago Presence - TVTechnology",
+    "date": "Fri, 04 Dec 2026 22:01:09 GMT",
+    "country": "Worldwide",
+    "source": "TVTechnology",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTVo3d19uZy1wYUdjN1FQd0lFczRLQkJDZzltRTIzbFlPZUNZMFBvU2dqVUpidzlKVHBPcnRoNVgteE9aTng5bFQwQUl0UGxqSk9ySGZpNHp2eFVOSnlSRXpFdTFRSS10SmI1OUloN2Y4cm5qelo1a3RlNk5fYWZmVG5tUHZNLWNIWVN3TjFFZkQzRmctOUpQZEd1SVJsUQ?oc=5",
+    "collected_at": "2026-12-05T02:44:57.026472+00:00",
+    "search_keyword": "virtual production"
+  },
+  {
+    "title": "Osmia VP: Developing a low-cost virtual production system - BBC",
+    "date": "Wed, 01 Jul 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "BBC",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uV1hwVGtOWFh6TEMzR3plcWJUVmlWZG1oeUZSTUxzUXkwZ3BSSE8wbTB4N0dhSjRYRHpzLTJDTjhSV3plb2thRzNyekEyd1pEMVI2Zko4aVVOQ2owdjRtMHZwUTQ4WGU2VWc?oc=5",
+    "collected_at": "2026-12-05T02:44:57.026582+00:00",
+    "search_keyword": "virtual production"
+  },
+  {
+    "title": "Women From Across the Nordics Build New Skills in Virtual Production - About Netflix",
+    "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "About Netflix",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb0tuR3Y3SUtleTI4dTZoTG5iTHFVbVR5QjJGek4yUG9Scl9LQlVJLTV4RF9HSEdxZ1NlR0dSV1FDeEFTTnZVZS1ZQVY1YWFUdDNld1I5emNXbEtjZm5yQnRPMTlfZG5VRGszVDlrUHBxdjV0RjE1TktoS3BxTEh2ZUZmX2Mwamo1dUo0NWNhWWNJNUppamN0bVBIYmdWLTVv?oc=5",
+    "collected_at": "2026-12-05T02:44:57.026611+00:00",
+    "search_keyword": "virtual production"
+  },
+  {
+    "title": "LG Electronics writes down Mo-Sys stake to zero after unit enters administration - Chosunbiz",
+    "date": "Tue, 01 Dec 2026 21:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Chosunbiz",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [
+      "Mo-Sys"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12eWlXWHVZOEZUam51TVZCR1pDUi1BMVZrTTQxeVlRQlIwV3N4R09JajVnOTc2cU9yUk01MjNLc1BBdDNaUzlFOEswMzZTOHJkUXpnRVU1NWloS0xfR0Z3cEFud245Ullwb1YyZndzUVNtWXZuSHEwQU1n0gGOAUFVX3lxTE02eDczZDJHdlo5ODlPbDEtZ09VUE5xa3Jfd2pVQ1g5WWFGOFQ1NldQMERGdnIxYk5DTjFKQTFMcWYwQVAyT3d6aF9QTG5Gazc3bjlLSXpHcm5ibnNRbHRYZWduY014Zy1JbThob2NldHAwTHlPRlI2clg3UEE1dzFYbTI1ckpHbXhTNTZEeHc?oc=5",
+    "collected_at": "2026-12-05T02:44:57.026638+00:00",
+    "search_keyword": "virtual production"
+  },
+  {
+    "title": "VFX Spotlight: BIFA-Nominated Daniel Morris of GABHA Studios - IFTN",
+    "date": "Fri, 04 Dec 2026 13:23:49 GMT",
+    "country": "Worldwide",
+    "source": "IFTN",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkVIdlZpNGxaUmRmTlNNOWRGcjkzRzlKVHJnTmlUUHJXNVh0YVFIbjJuUGJ5LWxKOVlvb2RUR3BuczhiSVZnblVYb3V5ZjlYVlZvckZYVGpIMTJ5Y0liNV9VaUZUUDhCdjg5Z3FlbWxzMkItOE53RmRzYm1yN1U3RUtzejRCT1drRFpxY0JBazBrM0xGS3EwVTQ0UDY1SjRCc1lqTlpKemRVVjdReklfbQ?oc=5",
+    "collected_at": "2026-12-05T02:44:57.423142+00:00",
+    "search_keyword": "in-camera VFX"
+  },
+  {
+    "title": "ICVFX, Australia’s first full-service LED VP solution, says ‘Yes’ to Brompton Technology processing - rAVe [PUBS]",
+    "date": "Wed, 21 Oct 2020 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "rAVe [PUBS]",
+    "categories": [
+      "In-Camera VFX"
+    ],
+    "technologies": [
+      "Brompton"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSkEwZkFiT3dYOGtQZnA2OFFhOGx1WFlKZ25DX290VTNCRkdvT3lIQmFvbFgzZ2hKb2Z1MVdRTFdxZlZwN2k5VnEzRmY3V0JObWR4WDNRd0ZWbC1Ha19TRDM4ZmtyczZLVTZpN05Hd3pCLVE5SV9jaHRZa0JXbTNMX2Vpb09ZaUNtdU9kd09rZDZMUkZGdkhLWHhlMkxZNmtRd2tURGVUTERBYUtFNTdwYnNweHltb1HSAbwBQVVfeXFMTnBOcGp6VE1xMmhmX2xXRld2Qm1fcVZ3RTA1NnVIRlRfY3JRVTZfSzhoM1dBN2V5WXRwN1JqZE5pUWFTWmxnS1lxYWlqbFVLMjhkazE3QUp4MU5aZU1QazZjWDY5QnVIZXo5alZJWXJPR0MwNjVMNXAxUEVvTkZjNEFUeG0wcEVVNGFReXhtMkZWWGlYS21Kb3NOZGJPS0FBX3hsNzZZdHYtVEQtRFliODdwcmY3LWVyR0pmU1A?oc=5",
+    "collected_at": "2026-12-05T02:44:57.687727+00:00",
+    "search_keyword": "ICVFX"
+  },
+  {
+    "title": "Claude Can Now Learn Your Workflows By Watching Your Screen - PCMag",
+    "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "PCMag",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOXNZMzVWRlZ2S08xVVBwclJrVXl5R2hrNnZRa2V4cm5ubHRzSldHN1FvUENPdFVmazdsX19oWDlCOWJremZmUzVpZEQwR0dEa1J1bnIxTmVHaVBNV1NSWTVETkZxdTY2WEdOZlUyZFNxckVvRHNMMFNwdDI0OVU0ZzB3TmxpMG54OTIybGNQZw?oc=5",
+    "collected_at": "2026-12-05T02:44:58.136869+00:00",
+    "search_keyword": "screen process"
+  },
+  {
+    "title": "NEAR Intents Passes $40 Billion in Cumulative Cross-Chain Volume, Led by $4.34 Billion in November - Cryptonews.net",
+    "date": "Fri, 04 Dec 2026 13:53:53 GMT",
+    "country": "Worldwide",
+    "source": "Cryptonews.net",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iNVNnbnY0bUxhdVlJT19GS1VWaWVUV1dXWF9hYnlHVXlqVmZSTzNfeWI2Y29neS1GZU8zRWJaUHAtVFRqbUFqR1JYRHR5d1Y1X1I1NXdlOGlsdw?oc=5",
+    "collected_at": "2026-12-05T02:44:58.587526+00:00",
+    "search_keyword": "LED volume"
+  },
+  {
+    "title": "Planar Mantis Series Rental LED Video Walls Now With Curve And Corner Models - Live Design Online",
+    "date": "Fri, 04 Dec 2026 20:08:31 GMT",
+    "country": "Worldwide",
+    "source": "Live Design Online",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2ZVaVhDTVduYV9uaVRKMGNIMElod3E5RE1CUUg5RWh3bDJ2bkFOTlB0SV9PZTRiTkdLX0hnSko4aDIzUThGS3BtaHJzOWdNaU4xZnpVYzdUQkt2akxOWFA5NVFsaWVJT3NDU3I4a1NXMWhLN0hOSmFjWTltZXZCb1FrdDVITGlUS3dnLTJJWkIyTjRxY05oSUFVOWQwRm5yRmZBS1JjVG5tZkZOT1E?oc=5",
+    "collected_at": "2026-12-05T02:44:59.116349+00:00",
+    "search_keyword": "LED wall"
+  },
+  {
+    "title": "Dynamic LED Art Wall to be Added to High School Lobby - Swampscott Tides",
+    "date": "Fri, 04 Dec 2026 03:06:37 GMT",
+    "country": "Worldwide",
+    "source": "Swampscott Tides",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU2l6OWlRQmd4bTR3NDQ3ei1MTjR5bllTSm9sY1BzXzJTLWlkOFRXZHgxLW1MNG1ydGhkLXN5T1pRVmhib1BDSXVYTnFWWmMySG5PZGN3LWpyNEk2Nk5yMzlRdXNLR3lkRGpVMFNOME03a25qazFLWUlPR1BZNEd0b014NFctNV9JbUtEamZIVDE?oc=5",
+    "collected_at": "2026-12-05T02:44:59.116390+00:00",
+    "search_keyword": "LED wall"
+  },
+  {
+    "title": "AWALL: The Projector Company That Built a MicroLED Wall - yespress.io",
+    "date": "Thu, 20 Aug 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "yespress.io",
+    "categories": [
+      "LED Volume"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15YzZHdkkxWlA1RGdLc1RzeHVRVG9tRkRNV2Vsd2tIVDNRMENvdzhzUmEwb0xUX0Ytb2YyUXh3?oc=5",
+    "collected_at": "2026-12-05T02:44:59.116457+00:00",
+    "search_keyword": "LED wall"
+  },
+  {
+    "title": "Just Video Walls: The MicroLED Brand That Wins by Selling You Less - yespress.io",
+    "date": "Thu, 20 Aug 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "yespress.io",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12bzFScU5aQmdCNHJjNzJXNmpBNG04aktOSURvS0ZwdU1Nal9Dc3JwQkxjMUgxN0RLM0FFU0k0RnJBdEdYYUpEeDE5TVY?oc=5",
+    "collected_at": "2026-12-05T02:44:59.116485+00:00",
+    "search_keyword": "LED wall"
+  },
+  {
+    "title": "Ryan Lampel - CEO / Co-Founder, Just Video Walls - yespress.io",
+    "date": "Mon, 19 Oct 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "yespress.io",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9icXFleVBOY0tYNm1WeXNGNWRvc2RqN1pMRE44WjJBZDlOT0plel9pZVZ4R1B0TzhwY1p4QlgwaVViUUpfZHc?oc=5",
+    "collected_at": "2026-12-05T02:44:59.116507+00:00",
+    "search_keyword": "LED wall"
+  },
+  {
+    "title": "John Marshall - The CEO Who Turned Pixels Into a Platform - yespress.io",
+    "date": "Wed, 05 Aug 2026 09:11:35 GMT",
+    "country": "Worldwide",
+    "source": "yespress.io",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rQ3d5LWNlNWtpNS1wa2JrTjUzSUJHYUtGcGUxQkFZLWw5cFpPTXhTakZZZ2FIaFppRnFxWENaWl8wVDBraUlpeA?oc=5",
+    "collected_at": "2026-12-05T02:44:59.116534+00:00",
+    "search_keyword": "LED wall"
+  },
+  {
+    "title": "Meta to support 40 early-stage XR startups in India - VCCircle",
+    "date": "Tue, 13 Sep 2022 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "VCCircle",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGVJVnhfckpUNlRTbHZQUk8yXzlsUTd2RnpsZnlfZmN2bmFBNGdWUVl6c0Nnc3BZUjIxQ2FsY19Hak9BS1dYdFhmWk90OHBfcTlPYW5SU3B0dzFXY0JPeVd5dGZQY2FCbnU2Z0xpVmpWLXN4WmhMSGduMkYtZEFlStIBiAFBVV95cUxQazRSSktFRENRTHhDZXR0OGxLaWhJblBKTF82N3JQb0NWejJId3ZDSkEwMnRIc3NLTXozaFh5cDVBckk2YnR3RFJBcXFITTNxakQtZ0dlVmV5aTdtdTdyME1GelV5eWljZi1lX3kycTRJNS1Ra0FMNi1Od0RJNW1SS1FYV2Y2bzVE?oc=5",
+    "collected_at": "2026-12-05T02:44:59.522449+00:00",
+    "search_keyword": "XR stage"
+  },
+  {
+    "title": "Visual Studio Adds Fonts and Colors Grid, Previews Shortcut Editor - Visual Studio Magazine",
+    "date": "Fri, 04 Dec 2026 18:56:58 GMT",
+    "country": "Worldwide",
+    "source": "Visual Studio Magazine",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU0Qtclp2WE5VOGxfRmJsWGtxTWxlZEMtYVlYbmh1OGdPTXlIdVg0WjZzTjlJWDlkRDZESmZ1SDZIRTQ0VEJfU25CTG1EQjJiZW9BcnVCTnV0c1NzQk1uMjdSQng1dDhXYXd4Ti1GcEJNT3BVS2FKUTRyLXZ5dmFtOXpQVUdkT3h6YlNDXzRsVXZTeWlCajYxZk5naHMtd1FxVW5xdGp4cE4yOGRVTFlDRGlQRTlZMmdXRTktVUVfdkQ?oc=5",
+    "collected_at": "2026-12-05T02:45:00.001791+00:00",
+    "search_keyword": "virtual studio"
+  },
+  {
+    "title": "TypeScript 7.1 RC Brings Its Native Compiler to Browsers - Visual Studio Magazine",
+    "date": "Fri, 04 Dec 2026 19:51:59 GMT",
+    "country": "Worldwide",
+    "source": "Visual Studio Magazine",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZF80WEZRSmFrd2hjbEpSMEwwWjFWOEowSEdURkhiMG54b0tMX0EyNWJER3cxaVBnc2NvRkxDNERCTERXUElMakNUR3VacVhLZDBtRVllcGJyVzBxY1dmMUZNS1lNT1lIZThTRHB6RXZCOVM2MzJPSE5LYVdDako5V3RvSWktWElNUUVWMUlBRXlNSmhVdWxMV3pYZ284TXlUWXBLaGo5aW1lelE1Y1dtY0JGYy0?oc=5",
+    "collected_at": "2026-12-05T02:45:00.001835+00:00",
+    "search_keyword": "virtual studio"
+  },
+  {
+    "title": "Media - Blackmagic Design",
+    "date": "Mon, 30 Nov 2026 18:25:06 GMT",
+    "country": "Worldwide",
+    "source": "Blackmagic Design",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16TzRNZkVLb1BQOHhwZmZOZWpIdFVMbWZNYUdxMm1nNklTOWNBOEFROWdMMHNtYVdBaGhETGJqVG0td1VXUnloRldmdEd1dkF4UDVhMGFhTmVlTVkySHJhNDl2YlE1MW5QVVE?oc=5",
+    "collected_at": "2026-12-05T02:45:00.001858+00:00",
+    "search_keyword": "virtual studio"
+  },
+  {
+    "title": "Dev Revisits Visual Studio After Nearly a Decade, Gets Lost in AI-Era Completion Maze - Visual Studio Magazine",
+    "date": "Tue, 28 Jul 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Visual Studio Magazine",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQREdMMXFnTm5YLXEzOWUtaWlCNnZqUUprZkRxeklaaEIxWTBLSVNoV0o3VGNGM1FESmo4RldjVk1NaTl0WVNSVTBDYjEyXzJ0VXdZOV9ncTVMUnpXY1o3cjdrTzdpUDAwQ0ptaHlMMTZiVmtSaFd6bmJXZW5mU05fVkZnLUZBQXo5STVHaGxPV1hFMWVDTjBuVDQ5bTdDREVYQjJDVWxKTmpfZTRFWTJwVlY1V1laVXRCek5UdnlWVDZ1WEpXbkhNUktGZXNlak9pTEh4ckhicDVaZw?oc=5",
+    "collected_at": "2026-12-05T02:45:00.001893+00:00",
+    "search_keyword": "virtual studio"
+  },
+  {
+    "title": "Camargo's new live-stream camera has auto-storm track mode - The Mt. Sterling Advocate",
+    "date": "Wed, 25 Nov 2026 14:25:00 GMT",
+    "country": "Worldwide",
+    "source": "The Mt. Sterling Advocate",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYkV4Xzg2TUVoYWM2V1ROMHIwSEVydVVWN1hvSXdzZkd5aGRzREpJUTNNMUNlV2xOQ0JqZE5HdlktZm5DVGVoNWNQeUtTSHNRLVBsR2VIOWxubk5Ybm01bGt5WkhtaE10QjhzbUZTNlQwemhJSkhHSGJDazNXUU5GRmNaaTZtdEh5aUYzT0ZEUjFuclN2RklCWHBn?oc=5",
+    "collected_at": "2026-12-05T02:45:00.456251+00:00",
+    "search_keyword": "camera tracking"
+  },
+  {
+    "title": "Best kids’ smartwatches for 2026, tested by parents - The Independent",
+    "date": "Wed, 11 Nov 2026 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "The Independent",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeE9tRkFna3JrcDNmOEZkM0JHZ1UwcWtnN0R2ekZNTU02SjFjV0x2MnkzN0c4Y3RUVWdVU1ZoeUlhZGQ5Yy0tbGo5Yk9zbVRlb2dsMzZEMzFhbTE2RHA0cHZDRnFReDZodFFVNkhaUllxT21TRlBFaTVfWGlscUZjQkZueHlSemtRT0o3dUR3?oc=5",
+    "collected_at": "2026-12-05T02:45:00.456373+00:00",
+    "search_keyword": "camera tracking"
+  },
+  {
+    "title": "Move Metairie - Jefferson Parish (.gov)",
+    "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Jefferson Parish (.gov)",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3M0I0aldRMjZKR1NfaTBjbVJvVWxvOTVJMF9hZ3hkTUlZN0VVenNXczFDRU1Ib2g0bVBfUUp4c1JuS3ZLVWNNMXVFYV85NjR6X1VzSjVQMA?oc=5",
+    "collected_at": "2026-12-05T02:45:00.456410+00:00",
+    "search_keyword": "camera tracking"
+  },
+  {
+    "title": "Bridging the gap between CAD and real-time rendering - AEC Magazine",
+    "date": "Wed, 02 Dec 2020 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "AEC Magazine",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRm1URnQ2Vmpxc2R0aWFlRFJvaEFienQ3QUQ3bGNjMVBJdHdsZGdOZGZ6anUtdHlQY3cyOFBQZnlGQ2NNVU0zYy1TRVQ0SXlkUGtic2dZczFHQXF5bng3VE00YUc3WVl0My1nM3ZJMU5FTTlEc1J2T3hhMVZoTTZPZ1RCWTh4cjRzbkZJT2REQVd3emhk?oc=5",
+    "collected_at": "2026-12-05T02:45:00.966224+00:00",
+    "search_keyword": "real-time rendering"
+  },
+  {
+    "title": "D5 Render 2.10 introduces real-time path tracing - AEC Magazine",
+    "date": "Thu, 06 Mar 2025 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "AEC Magazine",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1FYTDMwVWhmOU1GbHVLWlFPeGhPRUJNeEQxVi1wZU42ak9vRi14RG5sVG9sMFlLX3E0TGJac0dnYURUb2Y1ZDFwbVpFd0x6MGEwa2V6aHE1Q2VLcE9NS09vRy1vSVFQX3I3NExkV2JVa2xMaEZLTDhJM1RuVURHWTNLMVdiZThyS0E?oc=5",
+    "collected_at": "2026-12-05T02:45:00.966270+00:00",
+    "search_keyword": "real-time rendering"
+  },
+  {
+    "title": "Real-Time Rendering in Blender With NVIDIA's Instant NeRF - 80 Level",
+    "date": "Mon, 07 Nov 2022 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "80 Level",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "NVIDIA"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3Q5X19GbEN5bFRQdElDQjY4S1UtS19NME15NEdqY2Y2S2NVcjZJTGRaMDNRcUJldkVfY25JTFUxM2xYMUExa3F5NV8zSEdJdWItMjdOXzEydjdtY1NvQnR6RnQwdTVkMzQ5UVhCaDgyY0stZlhBYllYMmJSYlNiWlc0NkVkdVU?oc=5",
+    "collected_at": "2026-12-05T02:45:00.966292+00:00",
+    "search_keyword": "real-time rendering"
+  },
+  {
+    "title": "We Tried Real-Time Rendering. Here’s What We Found Out. - Engineering.com",
+    "date": "Thu, 30 Aug 2018 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Engineering.com",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM1Q1ZnZZWmxRdEg3TjExdENqeGw4OXYzd2lTVVEwbU54Wnc5WFAxbHluQ3JBdm9tRXhoa0JxWktlelZ1SFF0VjkwYkwwa3FGdUp3MnFhWHNhbEFVdm05RlBfdVlVU0NXcXd2SF9iR1dwclRxMDZCU0lPWnBUOHluV0NveldFcXpW?oc=5",
+    "collected_at": "2026-12-05T02:45:00.966332+00:00",
+    "search_keyword": "real-time rendering"
+  },
+  {
+    "title": "Black Eye Technologies Launches Black Eye 2.0 for Unreal Engine - Animation World Network",
+    "date": "Thu, 28 May 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Animation World Network",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZGpVYkZqLWQxSUU4dG5UVWNORElWd1pQcHVVWmRwclFZeUo0NjlPemlSSlRwd0xBLUVQcmJUVmdCWS11UDNERDVVRXdVQTZUTVpSbkdLWFNGZlF4eFdmUTJKUE1mQVRkZUZRTVVSbGc0d1VMRF9sX2xLbVdyMzJQVENQNVlwQ1RQWXBj?oc=5",
+    "collected_at": "2026-12-05T02:45:01.415820+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Is Disney looking to buy Unreal Engine’s developer? - TVBEurope",
+    "date": "Wed, 01 Apr 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "TVBEurope",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0pKZXVzWUhERTJpQWVpU1lxTjh3ekF0cUVRaTZ2NnhGNWlvVGdyZlRORnpOZi0temZaN2ZCUElWOVFjMkQxWlFsM1lGVmxheHR4RW02aUp4YmwzY2pTeTlYVDIwdnlFdTNsdWNtZzVLcFpVZ2ducXcxV1I4RzdiTnI4RDM4S0l3Q1pvUmdSa1NHaU1LRjFyUWdn?oc=5",
+    "collected_at": "2026-12-05T02:45:01.415867+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "ARRI Introduces LUKA, An Unreal Engine Plugin That Brings Lighting and Camera Tools to Virtual Environments - No Film School",
+    "date": "Wed, 24 Jun 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "No Film School",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine",
+      "ARRI"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Nd2hmM0hPeEhfdjZLbEQwMzBRYWd4UTNCTkp3NmptU2d3azUzWTZ2a2U5bnBpbzBMT3RydTBIMGxmZ0o1eWMxYUJn?oc=5",
+    "collected_at": "2026-12-05T02:45:01.415898+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Unreal Engine 5.8 Released: Enhanced Large-Scale Open World and AI Workflows - Inven Global",
+    "date": "Sun, 21 Jun 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Inven Global",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZGFQd0tpNkF2QUV2d2RCb0o0WDk1bW9YMzl3eUFXLW9icGJGcHBYMnE3SFhYUkNWSDB2RlI0bDJJUXhib2RDeXJ3RGN6QXFnTXRlNUhMcERBVE1RelFidk1RTXF5anFxMm8wdnpTWkF3dDljSnAycTFKYVQ2b2lScHpPN19BQ1ZKMHdOWTQtZ3RNVjBhT0llSVpVLTduZi1fN2RjSGtMSHFENmZhNl9HVFU4MUdJTDBI?oc=5",
+    "collected_at": "2026-12-05T02:45:01.415927+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "State of Unreal UE6 Reactions: Hype, Skepticism, and What It Means for Game Devs - 80 Level",
+    "date": "Fri, 19 Jun 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "80 Level",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHFYRlphSFpvNmxxU2J2WjZGT0g0YnowODBLWXJ3MUcyY1BYcFMyYzBzM1BlNDB1WGt5QV9pZ1NvT0FyNm1fby1CdlI2S0FUVFFDUHA1dnZXcDFTUmVMZnFjbnRlWkZYRGswcnB2S1Vmcks5bUdwUmktWnk4OW1oSTZtS3pPQTBmNEtjd3hnMVdwM3VDblJ2YUlEcG9LNUpFVEE?oc=5",
+    "collected_at": "2026-12-05T02:45:01.415952+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Chyron Unreal Engine-Based PRIME VSAR 2.1 is Entry-Level Virtual Production That Adds NDI and Camera Tracking - rAVe [PUBS]",
+    "date": "Wed, 04 Feb 2026 05:26:07 GMT",
+    "country": "Worldwide",
+    "source": "rAVe [PUBS]",
+    "categories": [
+      "Virtual Production",
+      "Camera Tracking",
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTVSbnNmaC1Uby1aSzFaZl9CVjJaSzZQcUl2QUxla29mZVlTMzUzX2tKTEZYWkxNXzJRY0hHUE84d183dXZOeEx5aE5hemJLTS1XTjc3X29saFZXcFhvMmlVQUJ0cEFLNF82RXlVd1EtenVJRUdURFpkU1VpVk1MSlhhV1hDbW1RSzVXd3JKMVFzVzFmeUZmamlsc0IzQmN0UWljYWwyQkNCY0RMWWFhdE9TYV9Tbl9Xakhwd2xINGg1QlBvM0dyYXhzONIB0AFBVV95cUxQSW9HMWI2RlFrMXF1NVlYWjRGbGhHYmZjUHB4TDNFYkNLaFJqUV9oQ1pCZDI5RDdpYnI3Mzh1OXdYYW5wa1Z5b3o3LXE4MjExd2VldFczV0dVMFVlVlprQWJhdWRwNDNobTRqRXhoX3RWOVd6S0lQTjdEbHJYNWxNYVcxZUdnaDRiQXNibTdpZ2VNbzJFb04zZ2xyY015QXNscmFOYVRsUllZM3A1d0Y5cHF1QjdUc3hzMG5aVllRNURQeVo5Y244cldCRXZYWmNB?oc=5",
+    "collected_at": "2026-12-05T02:45:01.415981+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Volinga Plugin Pro lets you relight 4DGS data inside Unreal Engine - CG Channel",
+    "date": "Tue, 04 Aug 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "CG Channel",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb08xTzBiQ19JdFJFVDdmWFpBRzVFemZqX3UxNWNReDJJVFMweWVNSFlMY3JBTTFDbXV2cnpuWDdXa3c1eGd2MWhkNS1UQUJleTlhTFoxTWMwTmFiRWdEclVpMU1kSXA1Q1Z2TVRNUUMtek5XaVJ4UzRpV1czd04xVExyMXM3bUE4MEZTLVVDaWdtMjN6UTlBbVE3SFAzaHdrTEZJ?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416005+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "10 things CG artists need to know about Unreal Engine 6 - CG Channel",
+    "date": "Sun, 21 Jun 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "CG Channel",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEltUTkwOFB2cXozNldyaWxIdFoxa21oN1JfLTk2YUtJM21vemd3U2VueWFRMUEzdWZGM2VwQ0ZuV0h0T2J4QXpCUUdoU0pteHZiVVVmeDFKbUlLekoyTVNDZzVJMlZUYk9GVlM0RDVoYWQ3aEliNTU3dGVNQ1RnZmc4M2JmdFpPM2NmTnlzN1oteFlx?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416028+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Unreal Engine 5.8 is here: discover its 5 key features for CG artists - CG Channel",
+    "date": "Wed, 17 Jun 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "CG Channel",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOGdXVk9QaHUyclQ1ckxic1ZUNW8tVmZEbzZyTEZVOXYtWWRScktxTjk1dmZNWGNhY2dVT2Jwa3ZCWjdLNUNVSVp4MUFwVVVBcUlXaE82VmxjOU05S204eTZhM2hUUzluLTVyRzduNVpuRkVQSHlNMGtsSTN3MmVrdjIyZk9SS1N1aDBrMmFqRUd0U0k?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416050+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Discover Milk VFX’s Unreal Engine pipeline for Surviving Earth - CG Channel",
+    "date": "Fri, 04 Sep 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "CG Channel",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUdtQVdIRTAxLVNldzA3VW9rMTYtMml0eVlnUk1qVTZLb25mTmkyTk5KOGthdDlucHNjTVFqSFJaWGh5cGpvWVp5V0ZmdUhObFg2WERteEduU0ppc1VxTDRUenJXRzNOZmg2YjB2U0Z4T2pJTXRzLTJSX0lNaHVLX1NKbFZHQ2prWEkzSFBEY1ROV0RNWEFxQUtaQ1g?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416080+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Epic Games launches Unreal Engine 5.8 - GamesBeat",
+    "date": "Wed, 17 Jun 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "GamesBeat",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EbzlCb1V0TS16cGdWaDEyMFpJb2Y1MWV6ZjQwdTFqeE5kbEhQeEU1UEthWWQ4RkVSay0zb3R4Tno4Nl9GY0RyUlM1alB2Q2ZRVEVFQUdoU1JpbmtDWkpWcFg1c3BlUGtnbHQ1ZA?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416101+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Unreal Engine 5.8 Tidies Up - Digital Production",
+    "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Digital Production",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15d2NUUkgtQTJrX20wSHpzbks2ZzhpeHhEVXcxTjNfT0RmNXR4TlZKcFdzT0VKWWpMYWpoQ1dMRkthWXU2bWR6RTZ3LWVFNUlRUEMyZnh3QTdUUUx4WGJXOU9iNWRyVlh1ZnRTUlVMelpNeXp1WEszSw?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416120+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "ARRI LUKA Unreal Engine Plugin Announced – Virtual ARRI Lights and Cameras, Real-Time Lumen Previs, DMX and LiveLink Control - CineD",
+    "date": "Wed, 24 Jun 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "CineD",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine",
+      "ARRI"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSzg2aWtUQ3ZlMDI4aEZCM0RGdDdmMkFwRUhPeFQ4Nk03ZU9Lekh2Z1VPMXlZYWdzLTlBODJZNHlhQmdkSTgwXzNnS2FTb3JIYVQtZjFQbW13VWxWdHdlMVczNHRQM0VKcjMtX3FZUk9SSURsV2Z4a3RlZjM3Xzd0bmVkOUNQYW91c09FV0NsNjV3SE9WUlRhME5IXzJ5bHktVlN3QWpSRURZMHN4MWt0V3Nsd2dNQkFfbU1MZkw4Z2ZYNWlCRmo3dGVRdktBSnJuUVVCbWVhMVcwUlU?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416153+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "[Industry news] Dave School of Digital Arts Named Unreal Engine Academic Partner by Epic Games - mcv/develop",
+    "date": "Tue, 31 Mar 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "mcv/develop",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTHNLalQzMXBrdWJWSWNMVlR5QTRnbzFOdmdYeEVYMlQ0U3BHMlI0dTVDTEx5eGNuSFhRa0dzbEJadHhMdFU3enlrMlhuYUpva1VRblpSUm1qbjNHbWpfem9GV0FpNnc4cnhHa3NxWF9Ia0RncE9GWmFlY2xCemtvUFFqRTdKZUNzdUJqaXhmdm5sUXUxUzR2eWtOTVRLVGpSUGItY1EtODE4bGVTQTlRZDdoR01BSHVDQUFaRmhON1dwdU0?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416180+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Unreal Engine 5.8 Preview rolls in - Digital Production",
+    "date": "Thu, 14 May 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Digital Production",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnJfcFFHSnVXOGlEdl85M2l3SG1UZE1TeTRBcS1oeEtoQjdoOXVpN0cwY1NRbi12SG5qeUlUU2J2LUZMVVRjZHBhUXVwaTFTeklxZTZjRjJjem92REkya2pFVEVxcHAwNHlleW1oOFRYZ3JBQ3NiX0M0a1dTMEN2WFdB?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416203+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Unreal Engine 5.8 - Official Feature Highlights Trailer | State of Unreal 2026 - IGN",
+    "date": "Wed, 17 Jun 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "IGN",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObURJeWttOWVER3Q5YVUzXzhkWVlzbVJoOWcwSkZFd01ZVktoMGRDMHNqdGlRMnZWRlZSbnc3dDVYVnQ1MDY2YklFSkRRZzlOZENtYVBUQ0N6eWlwQjkxOHlSQnY2TWl1NUNpeWxwLUZMN1RhXzdpdjVPd3Y4UlhNV2VDZzVISlNINF9XeEJ1WDU4TzlIenV6VS1kNkExQ2tybEE?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416228+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Live FX 9.9: New Unreal Engine workflows, in a 3-part tutorial - Digital Production",
+    "date": "Thu, 12 Feb 2026 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Digital Production",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQjUxRVJVRGhUOHFVRE9sME9qUzhtTllGMTVHU1NMWnBSN0V3QnlYSzc5c2hwOXBaRFcxSjFvZmJ1QWJyUGJORUNoa1k1VWZKUmE1NnZKQ0VTeEtKQmhVRmVsdTBzQTVEWVhDOF92bjNCR2JmS09kOXR5bXQxTE9paGRYYmNjLXg4RjlkMmRLa2kyUHVqNDA3d192TU85OHNMLVFYOQ?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416250+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "How Unreal Engine Technology and Unity Are Shaping the Future of Game Engines - Tech Times",
+    "date": "Sat, 14 Mar 2026 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Tech Times",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb0QxMkpWNjNQamV4UUFKbzJrNjFZZEplbnhyY0h1VWxoZXJxTGg4dmJGaFMwS3F6aWR5X18xS2pFY1JlWGZ6X05JRjVYb21nOUdfUDNNb3NId25zbzZBVDVwemZLX0dqcEt3ZXVTSHNUWUxaNmJjbDlKcUdCX2tlNG9YSTM0YVpWV1RXNGQ4Sk5pTENqU21UVVdtamZaODBybkVqN2MxSlJwRFVVLVpfLUdOUGxLYks0bGUzaWVn?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416273+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Yuki’s Revenge: how Unreal Engine revived Tarantino’s missing Kill Bill scene - fxguide",
+    "date": "Tue, 16 Dec 2025 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "fxguide",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVpYYVVTZEQ3amZxX1U4VmVCQTRyZ2dyNmtPSjN0dXNBNkVoYmVBSXY2dUlOMVFLX2MtUlEyRi1fdmRTWHB2bUxMZUw0R3ZvVEFfWmJDa2swTFlpckJGQVphdVJpa3QzRVlFQlFrSXhFendJNWRLOE9OcktROWVXN0kxd0ktejVxOEFDcHZXM3g1dGJ4T2lNeEJiZlU0S2RBbWdyNnA4bDdpdlJzQTBF?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416300+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Why Gore Verbinski Thinks Unreal Engine is Killing Cinema - No Film School",
+    "date": "Mon, 26 Jan 2026 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "No Film School",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KVlpyRDhfb3FWYUw5TDhWeXhsNFVGS1cydkpMNldqX3VYbkZzZWc1V0MxcnhfOGtHSkp1aXRvTy1qcG44WDFsMkNyc2VfektLTVlOT2hlRjRrRmYwYXk5LTZPOA?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416323+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "Unreal Engine 5.7 Now Available - Animation World Network",
+    "date": "Wed, 12 Nov 2025 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Animation World Network",
+    "categories": [
+      "Real-time Rendering"
+    ],
+    "technologies": [
+      "Unreal Engine"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nVUg1MEVVa0VON1dPYW4zc2RvZEwtNkhNYmhueHpweDJGUmFOQTl0eWFUYkpiMGJEaVlqaDBaTkR4dmtGSU83VUVpYUJmZFVVSkgxQzB4eEVnWEZnU0x2Z3p2M3o0dw?oc=5",
+    "collected_at": "2026-12-05T02:45:01.416363+00:00",
+    "search_keyword": "Unreal Engine virtual production"
+  },
+  {
+    "title": "See One Set virtual sound stage in Oklahoma City - The Oklahoman",
+    "date": "Fri, 31 Jan 2025 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "The Oklahoman",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdjVPYXM2bU5vR29EeW9LTlFCRXAwa3hzTkVMaWJLTzAtRTlMWGs4SmtaTjl0Uy1xNndRZFNzdkdLVXpsRTlGLWxDc2xCQ1ZpQS1LRU5kSFRkSmpaS0U0M0RLQXlxMk9HQU9wTU9UVGp0ZjdvN0lEWk9iVnNwVUVPRl9FNTl0Z2RhZWJMNThLck55X01hVWZlQUxKMDEzWVdLdmJnQ0VTMTVFck1xZ2JGak5sUXlPeFZObVE?oc=5",
+    "collected_at": "2026-12-05T02:45:01.929234+00:00",
+    "search_keyword": "virtual production stage"
+  },
+  {
+    "title": "Take a Virtual Tour of TRG Multimedia's Virtual Production Studio - AVNetwork",
+    "date": "Thu, 27 Mar 2025 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "AVNetwork",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeFJkdkNqRTMxM1JCY1Z2ZjFRSjJVWndfVmcxc2pXU0NjYTNnLTBoYlJnSEw3bVp4d1BWV05vSFZmWUVPaUxLR2ozOEY0MTQyblZlVUYwejVoMjVrei1FMUpRN3M0LV95WUtDelBMS0xDX2lUdS16ZENOeDA0bzdoN05la1RjbDZxS0hXMHowR0Zqakx6bVZpbDh3?oc=5",
+    "collected_at": "2026-12-05T02:45:01.929277+00:00",
+    "search_keyword": "virtual production stage"
+  },
+  {
+    "title": "Mexico’s Premiere Virtual Production Studio Turns to Brompton Technology - AVNetwork",
+    "date": "Tue, 03 Sep 2024 07:00:00 GMT",
+    "country": "Worldwide",
+    "source": "AVNetwork",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [
+      "Brompton"
+    ],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFk1ckhFZy1ySm81TE10ZkhvRmxyUlowNlRjMlBIWU95OTZ3MjBhQ0RPNUN6R2xfMXZJLUtIVk1KQmpwWktZbU9kV2RnLTh3dnozWExWdE5sVVdXWGhOaGp5T0VyLVVESVFuYmIxZi1pN1N6RkRTWFRYMmdlOTZGUFRwR0RmYmJzUHg3NklCVkIydGNsTEhCWXNNbmo1NE5rZkE2eA?oc=5",
+    "collected_at": "2026-12-05T02:45:01.929308+00:00",
+    "search_keyword": "virtual production stage"
+  },
+  {
+    "title": "First-Of-Its-Kind Virtual Production Institute Approved By Board Of Regents - Texas A&M Stories",
+    "date": "Mon, 12 Feb 2024 08:00:00 GMT",
+    "country": "Worldwide",
+    "source": "Texas A&M Stories",
+    "categories": [
+      "Virtual Production"
+    ],
+    "technologies": [],
+    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMVVkczhGaEJLLTJadjExU01zZ3M0c2F4MTh2Wi1LNURHQnBZYlpkdjJZWUxJVW1MMmJEOHFCa3BieVdNTklIU2x3dmw5Zl8tcjFUSUxiSnBXYjE2TUQxdDMzdGhYMExxRnZyWkVybGRWVzRsUjg3OGhwSExJaWt1M2NuQmpBQQ?oc=5",
+    "collected_at": "2026-12-05T02:45:01.929331+00:00",
+    "search_keyword": "virtual production stage"
+  },
+  {
     "title": "A Match Made in Virtual Production Heaven — LBB - LBB - Little Black Book",
     "date": "Wed, 02 Dec 2026 21:39:55 GMT",
     "country": "Worldwide",
@@ -42207,759 +42973,6 @@
     "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZkx5V2RvTXJ0VUhiMDdLX1Utcng5VG9VNzlZb3VmSnllMzJuUkhIZTIxbUY1enMxWDA5LVJyRUlWMGtabHB1NDZVUjZrNDVLd2x3X3RWTzFGUm1oZl9sOTVrRW4?oc=5",
     "collected_at": "2026-09-12T12:43:10.372128+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "The Evolution of the PC Graphics Rendering Pipeline — From Fixed-Function Era to Real-Time Path Tracing - Wccftech",
-    "date": "Tue, 27 Jan 2026 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Wccftech",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVE0U190dnVoS1F2aXZaam9WOXI2SV9OZ3Y3ZnE2Z0JzQmg5SHRFUW5EYzZzam1reXY5RzQzdXJSSkFNcHNGelh6WkFWdkxpMUdTOENyMmdPTEhES2R1ZHBFSHZRdHhscTJocUxraFdBQ3YwRkZFMkdKNlM0X3ZYeVFuaE12WnlxUEpWa0kxblV0LTNWQTNJam8wQzB4LV9za2F5aDdvUnZ1VDMxV29MVzlqS0gxZ9IBuwFBVV95cUxQNThITkI2Q29qT2kyVlRLTHVzcjFlOWlrT2hWa2JLMV9aRVJ3V1BUZjQwS3k2cjQ1WFhqYkZ4bXh5anBCbFZhakxIbTItRXhjZmtScmhraWJ1a180aWNQOFNITW8zZnFvMnRNNThORTNuMlVfYWo5cEM0ZzZkY3Y1eEpsOXJRbTlJSWU4ZVdoVmtrLXNqTWY4Mk1ISFRVTlNyRDJGcFVnZWNmUlhLdDJXOWZIQjkyOHFzR0FN?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372175+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Two decades of progress in a frame: SIGGRAPH's \"Advances in Real-Time Rendering in Games\" turns 20 - cgw.com",
-    "date": "Wed, 13 Aug 2025 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "cgw.com",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0FITlNqN1R2bDlNLUJWUGNfdzNfVWFlY2lKUkN5YXB6eUc4c20wV1RLWkcwX2doUGlvTTJCZ05KcG01cVpZQ3RRcFV1dEttWkJoemNaMHp4b3ptUHE5c0FXT0hVdFVDWmZwcVk5Qk9sWkF3Tkl4ODhkODE4WmVidmJhVVJsbjVQcEJPV0dNcnM5VlFwNmxqZ0tmTUZVUC1BTUE?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372216+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Integrating Real-Time Rendering into Film Production Pipeline - 80 Level",
-    "date": "Mon, 23 Mar 2020 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "80 Level",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjBoWU9iLV91VkRwbEdMTUhKMm5FY1hCaEJvSWU5VHF2RkxSRWRRcGNvMFQzUGpXX0VzaHExeG0tb1lGLWUxREtveVJlX1pfdVgwWW54enhveEV0cTVYVldsc1V5TlI3OWJ4SGxJWVJrelFRNnoyTjkyTERhZVQwNzhtRTB2dEk3Zm9DZQ?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372251+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "High-Quality Real-Time Rendering Using Subpixel Sampling Reconstruction - The Association for the Advancement of Artificial Intelligence",
-    "date": "Sun, 24 Mar 2024 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "The Association for the Advancement of Artificial Intelligence",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoaDIzaWRiRzFkaWZ3Tjlpc0JnS0FwZHdtOVJ3YzEtWUVhOFplRzZjUEZmMlZUZWo3U2M3a09Tb2MzV2NHSWdXWHBzWjNYdDBTYm11TTAzTmVnTjlZQU9JX2xxcjc?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372294+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Maxon introduces new real-time rendering and cinematic previews solution for architects - cgw.com",
-    "date": "Wed, 14 May 2025 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "cgw.com",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXFDclJJRjR6ZWF3aDFhVDd4TnFGd1Y5cnQzMGVWd3RIbm91RnFYZHU5NFk4eGZjU1JqZENTdDZtMlVpY2Y4QTBPd3FBcUNmaUxYcWh6bmQtbVlKVU5QYUNZZE9IOUc4RDlSVTk4TFl0cjU5YzFPSWNySG16LW1NNlZnYTltcVNKMjJQZ01MRmx6RU5jeThVd1IybWc?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372331+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Five tools for real-time rendering - AEC Magazine",
-    "date": "Fri, 21 Sep 2018 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "AEC Magazine",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfdVkyZ2hYaGg0UWxYeC10aWs4X0NpbXZxcW9BbVA4cXBxaDA2TVlrMXo3QzV5UTM0UVVWU2U4YUk3ZkhQdm4wWURJaXltZzVpRFJKM2t0bzkwc0NVVExWNF9WNVdkcmV4VVFYVUZKZUdLcmQtTDhR?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372363+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Realtime Rendering With OpenGL – A Students Perspective (Weeks 8-9) - Game Developer",
-    "date": "Wed, 20 Dec 2023 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Game Developer",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnU5NmsyaUVWaF96YkE0cVYzZk0xZ1BPRmNVcTJqQzIyT19EbFhJZ0REdWRxT1hzM1NDQUNQMVNxQUtjX2F1bi0ySHlfWVg1NUxLOWpoVTFvajVmTmNHT3MzN0RmQkNhY3JmRE9nSDU4SlBHYWtTZ0VNaVFDYTZxSTZiVWZLdkVXMUh4bDlvN2VTLTNKM0hWQ3RHa05qUVVCbzJr?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372404+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Integrating Visualization and Design with Real-Time Rendering | Petr Mitev - Autodesk",
-    "date": "Thu, 31 Aug 2023 13:28:27 GMT",
-    "country": "Worldwide",
-    "source": "Autodesk",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlpQcXZEbV84ODY2MW93NzRyT3BGYmcyVW4wLXpvMFctNGpoa1ZFdzB4Ymg5MGwybVRDY1FzeGJvazd6TTRpVlF5eldGbG5CNWhyTjBPWldLcF92YjdGOWhHdS0yX2R5bEpaSkVreVZ5RWlzazlLS19WYWFEZS0wSFFmSWRwTkN4Wk1CYlJlTkZ0MHBMekZ4STlwdXJNTVROX2YtOTJ4WkR3OGd1UWlubjZkZ04?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372439+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Rendering in Real Time with Spatiotemporal Blue Noise Textures, Part 1 - NVIDIA Developer",
-    "date": "Fri, 17 Dec 2021 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmFNU2dzUGJuUTdWX1A1N3p4d2hGc3hrRWJVTEZSQ1RkTFh0VWZRYmkyWHJGNFRwOC1qaFN3d09ZMHl1d1E5S2RKb20wR1RXakE5NTlVTFJraEJOUEctOXlnNEQ0bmNPYWJLZjdDN1VodlFITGFwYk03aEJMTEZFMlZzOVVfM0x4ZEdLNzAzVkVQeUFDQzFBOC10QVlYaXdBUE1EYnpMYw?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372477+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "NVIDIA Research: Learning and Rendering Dynamic Global Illumination with One Tiny Neural Network in Real-Time - NVIDIA Developer",
-    "date": "Tue, 22 Jun 2021 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdW9HRnRld0xHZ0JTTjBCT1AtbnVPU2RrZW9HWmVpV2RzRjRhRms5X3RnSF9QMUVUeEVleTBOLTdYbXlFOGpqLVE3bGRxMWZrTUlMeU0xbUtXaDUwR2liTkpMQkhoaFdENV9CbFhYaWlnSWl2VXA1WG90REpXTld4c2c3emZoZUs3dWZTaUw1TG5nZjJvdHBfbDY1MEtaMlFyZXpiQ21FWmdzcXlwbXhHdFdxZTJkTUZpM2tMdXpxVHNnbkdMMGRwYzJhcWJjdFFjZUwxa0xGdVJhWVk?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372519+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Low-Latency Space-Time Supersampling for Real-Time Rendering - The Association for the Advancement of Artificial Intelligence",
-    "date": "Sun, 24 Mar 2024 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "The Association for the Advancement of Artificial Intelligence",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MWURnX21XUDhuNXpvSy1rSUkwSkpaYkgwMWdYQlhQOHlKeWdXSjBIMG1wTzA1NmZyOTFXZUE2c2U3VXJVNGF0ZXlJN2dhSWpTLWFpMk8wTExmenhYd245NERGVHo?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372560+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Splatbus Achieves Real-Time 3D Gaussian Splatting Rendering - Quantum Zeitgeist",
-    "date": "Mon, 26 Jan 2026 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Quantum Zeitgeist",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SVm11eHFlc1BISmZYbk9GQndkTHpDcFBocXZRc2d1N0NFVDl1QzR0X0hoTVVvcW9MOUh4bVAtN1JrRDJWQnRsQkxkLVUtS1ZCTGd0VGt4MUZEQ3F0Um0yMlVVWmlzNHJfaGx6ZV9ZdWdSSWF3?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372599+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Chaos Delivers Maya, Houdini, Real-Time Rendering and AI Tools to Blender - Animation World Network",
-    "date": "Mon, 15 Dec 2025 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Animation World Network",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTkhZLXNLbDNRQlNFOWdtVk9PU0xFcXppMFRWb045ZGF0WHNxNld0N1FRN0ZwWFdrX05HNW1pQW5qOUlYSHVsTmhFNkZ1Yy1qaDZ6Y2JDbEFVMUdveWRYOUJ0VmZXNFJBbXVHVE90X1RqWFMzbzZaRnpUR2NvanZxUERad2JYcDZTb21xcUZlQ1BFV2JNc1poVA?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372637+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Edge Consistency for 4D Gaussian Splatting in Dynamic Scene Rendering - The Association for the Advancement of Artificial Intelligence",
-    "date": "Sat, 14 Mar 2026 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "The Association for the Advancement of Artificial Intelligence",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OOGc5dUFMUThXOUVKeG1QdV85VHBRQWZGc2hPR0NTT2FVNE1Rd3RvcFp6MVRKTlQ3MUlYaHZOTTJYTmtnWU53cW05aFJqWmc1NVNoYndYTlo3ZHVWeS1yMVluc1c?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372681+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Beautiful Unity 6 Real-Time Hand Rendering Showcase - 80 Level",
-    "date": "Thu, 15 May 2025 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "80 Level",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81d0xSZXJGc2JjZlBkX1k1em1iRl9mMC1GTnRVZXY1NnAyVmwwVmNjVmFpRm9DWlJhYlVYaHRJR0VPbU1kd1AyNW0wMC1WaDhsbENjMmpsN3dnWkctMDNIWjhRU0RMZGhvLTJvcWtxenc5eHg4RjNhek1pR2QwOVk?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372715+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "3 Examples that Prove Real-Time Rendering is more than a Visualization Tool - ArchDaily",
-    "date": "Mon, 05 Apr 2021 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "ArchDaily",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnZOcklMTXN5R24tUER5bjFzZ0FGM3JRWnN6SmRDWGp3dEY2VTloQ1VNZGpycWlhVFVyT252Yl9kQXB6Sjhua0lOaEhXci13TzZKblFyOUFaQlRxX1ZPZjZUcV95bnFxMHZXVDFNSjBGQnN4WmxOb3RmU3gtd0VDc1hLRlAyMlhzSFNQc3ZkN05YZHI4TElSMHdOWHRJdUMxSHFiUFV4a3RwaGpr?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372751+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Building the Future of Real-Time Graphics with NVIDIA and Unreal Engine 5.1 | NVIDIA Technical Blog - NVIDIA Developer",
-    "date": "Tue, 15 Nov 2022 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [
-      "Unreal Engine",
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNTVUVnpGb09pTWdkOVFVdDdkWDNjdUFNaVQzcW5vNmIyZVJoQ0h4WTN4bUtKeHNPNV9GQ21PUW1CalJYT2hoQkNhTFlvSVVPTnk5dHBqcWh3SUoyMTk4LWVyMmctWmJvTjEwek40ZVQ4WGlBYkUxb2NtRlNQaEFnSVFtM2MxTlc4OWI0b0xwMTlndjhwSnhJcmlRU0N5Rk11TlJRSF9HUWJ1dEVqQVpv?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372791+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Get This Real-Time Artistic Rendering Tool For Maya - 80 Level",
-    "date": "Wed, 10 Jul 2024 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "80 Level",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZMFlqd2JMeTdsR0ZDUlNmdXBPMUxWLWwzNTNrbF9OV2t4S1lXRkRPTjZDdmlXSEpkODJfbVNPQkg1QlQ4Um5VOUt4dF9FUGlPV05iN2oyZm1faFpkTUhadHFvTHVLLWdmQ213djV2aTJBUWZMWjhKRjVacWV1OHc?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372824+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Ditch Unreal Engine 5? Chaos makes real-time rendering simple - creativebloq.com",
-    "date": "Wed, 06 Aug 2025 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "creativebloq.com",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [
-      "Unreal Engine"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzFOakFNbmZzZDJOdkZaM29uMV8wTmpnTGxtaG5ZaU1PbW90WTMzdVhfWU45N1pzbkNHcm9iLXpySllPejEyU3hmMmNTczdNV1liOHlzV0pxaWRVNy1JUmFfSUJ2VVdCX2pCUEgyeWYyclNxb2I5VjVRanRHd2g0OXg4Nm1ta0Y0ZW8xa2pIY0hMUHNfSWRtdTNxZ09ndUJWRjJ4ejQzbw?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372858+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Effectively Integrating RTX Ray Tracing into a Real-Time Rendering Engine | NVIDIA Technical Blog - NVIDIA Developer",
-    "date": "Mon, 29 Oct 2018 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaS1IV2xwQ0Vic0ptTFduVDRjS2t4MDQwdnhQcFp3RFRnd0VmbnlzOTc5V2dtUUpYbjRJUzlpZkIwQ0gxelA2VXFCdE1LUUZjanIwMEFfTE1ScURzRDNXazdUUnpGQnJpSjJJeTBlR2tRcFFaS0dOUGh1bE5yYVlZaERTeGViLXJSa0l6SUNlSS13MmJOdVlYdG9jNVZoRkRsUGRZ?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372910+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "NVIDIA RTX Technology Realizes Dream of Real-Time Cinematic Rendering - NVIDIA Newsroom",
-    "date": "Mon, 19 Mar 2018 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Newsroom",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVMwSTZscnRXTEVhRjRzSnktMW5PZ1FuaW1WVWN5ZnhiaWg1dW9oamVPYl9ESGVKSTFLS3hNYlZUdkVCZ2t0U1VUMGxiV1RWUVFYY1hvb0NsTWVSaXlIN1k4ckJmaEx5ZFNMVTEzTmxmQk5UbzRGYkk5SE1vbE5Cb3pBMU1jbDNORDcwZUx5U1BrWGRJaUpHbHJMX09hdEs5Q2FJOXkxZw?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372946+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "How AI and Real-Time Rendering Are Shaping Architectural Practice - architectmagazine.com",
-    "date": "Fri, 29 Mar 2024 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "architectmagazine.com",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV21QT2luOFRWM3pXc1NxbUpNbWpOZnpSYjZjYWNWbklIZTdpX05ZREJsWkZLb1UtZTlDa2NKb2ppVks1b0t0RkpfcHVDOFFnbTNtYnA5TVFNcTFqSU5jMTA1a1ZUalhoSnFNcVljeHVYN0xXMFNOZ3pqeC1qNXVadnVMNXppX1lseDN0VnVkbTNoWVgxbHlCWEhCdFFpdGxHeUR3UUlWZzVJUE16QTBWbQ?oc=5",
-    "collected_at": "2026-09-12T12:43:10.372982+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Real-Time GPU-Accelerated Gaussian Splatting with NVIDIA DesignWorks Sample vk_gaussian_splatting - NVIDIA Developer",
-    "date": "Wed, 23 Apr 2025 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOXM4cjBrQnpTekRPRWhvODhCVDg2UXlMYlhBdk9GX2tyQWZtMEJ5OTlVeVZJOHc2Q0UwREIzNm85ZVFrcEhQUV9wdUZ2NDlkVzNVSFRPcFMtTEpQd1FNTWZkZkp3d25VTDl1WTdQQ1g2QTZ1RERiZm9LXzBHVk5Kc25ZYUI0WU5JWlBVMmVPbURQUjl4b0w4eDd1azE5ajB3ZnBaNEtvZHItSE1yaDdWaVltMk5OdmFkUmk2Ylh1aHhzOVVhNzlUb1FDOFA?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373020+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Physically Based Real‐Time Rendering of Eclipses - Schneegans - 2025 - Computer Graphics Forum - Wiley Online Library",
-    "date": "Sat, 12 Apr 2025 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Wiley Online Library",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81TkpKYUZKbFd3ZTU0a2t1ejhpNElMa1hLM2ljWnpKZmEwcm96eEd2LVRna1hRbkZQdGp2c0RIZHZoZHNZT2M4emNuUlBNREszOVU1c21PdHF0S0x1NjgxMnBqZ1d1MEpreWc?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373068+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Real-time Rendering in Architecture Evolves to Become a Natural Workflow Enhancement - ArchDaily",
-    "date": "Tue, 25 Feb 2020 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "ArchDaily",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZklESlFKZ1A5bVRmcWRDbS1YaGNZOHVMakJqRmJRRW9OaVBLZlFYQ3hSRldQUVVzX3lUaTJTLWE0ajVEX3ZyOUZjdEliamRYS3ZFXzlEbm1lTG9PQ19BclM2WGtBT0p6RGx5UFJ1SGZEMHBUNTN5RnBHZXJEckdDNEFkMERqQldzNy0zTURyR3ZZdVpYM1FPR2NSMlc2RS10dnFJc1ZGbEVFZzg4UHVNd2tGak9OalB0?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373105+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "NVIDIA DLSS 5 Delivers AI-Powered Breakthrough in Visual Fidelity for Games - Sahm",
-    "date": "Mon, 16 Mar 2026 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Sahm",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA",
-      "RED"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSHgwanRSQ2J4RzBVVU1DVUMtOHdxRklaUXhpcENtRDhxakg2bHNWbkZ1b2NrSmFWUW9IVTJpYWJGVVNib0I2d3FXdEdiX1NVeHVfb1Jrc1I5cmZuUUI4eTU1Yll1QjIwcUJFaTAtNm1idnMxQ3JaM0VaZVNzWmltVFNaaW9YMlpPcVBHVER2VHFkTG1HVEZJcUVjZlJvRHRnNldwTGsxekZFM19IazZHZzA5ZC1HS1otMDhGcmg0NEJNUXVXalE?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373140+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Rendering Millions of Dynamic Lights in Real-Time | NVIDIA Technical Blog - NVIDIA Developer",
-    "date": "Thu, 14 May 2020 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRkVLNXVOYU1FSGUwaXhvc08wSzQwcDZkRi05UWtKWldUODhOVU5IaHNta0d2Y3oyTnNadDZTTGZuVzFrTU84UHhPY0h1cjJvZXNweG94LUpUajZlQk1uQ0RlT3NaQnRtZGNQNFlndDhVV1BadFAwTXZaaVJWZnNxWllPRGFfUU1pc3RVZA?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373176+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Real-Time Rendering For Animation: What’s The Catch? - Cartoon Brew",
-    "date": "Fri, 24 Sep 2021 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Cartoon Brew",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3dCZlVjR19GNW1YNjBXa3d1LUpRZ2VDVDgzZG9pTUxjcDNCVWMwZTFjVmZfRVdReVZqT0VKNU5lX3JkS0k1NW9vNm9HVFJ0OVRRcVl4QXJYbEdHZXI1bDJBOVV5WU1reUxFenJjaFZRRDVnQWhYZm43Mm1BVnRGRGN2b0lZWHdDRUwyMGJIdGIxY3dZTTZuU2FaeENMSTA3eXhwNWNOTGxmeV9TTHpkVWcwQQ?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373215+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Real-Time Rendering for Revit - Engineering.com",
-    "date": "Wed, 28 Sep 2022 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Engineering.com",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xZEtJV05sMDYyZnhoVzNCZzVKUkR4bnJTTjNBVUxLTXkyMzgzbGctZ2NtOEFuY19teFFheHprazUyaEVTdnhnNTRlQWZBS3dGa0lFd1ppUEFtcmFNZ1E4MUlhQURuNXZhTlE?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373246+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Hybrid Rendering for Real-Time Ray Tracing - EA",
-    "date": "Mon, 25 Feb 2019 23:35:24 GMT",
-    "country": "Worldwide",
-    "source": "EA",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TUUk5YmRjcXFKVXJvcDJJa09HSk1kQy1uNGk1SXZGMFB3dmlmZXV0NHFuZjljMFBFeG1uYml6SmtCZ1B3Y1dpS1BjaEdiU2dYZ21lWU9QSk5zM3NYRDBDMEZfVi02LWlxd19CZWR0N2dLWXRRakV2eU53cw?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373276+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Making Real-Time Rendering Less Daunting: Unreal Engine Online Learning - ArchDaily",
-    "date": "Tue, 13 Nov 2018 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "ArchDaily",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [
-      "Unreal Engine"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkdhNDNFSV9GNldQMnNtWEZZNFd3bGc0ZUthaHp2cWp6RklfRkdhOHZteW85OURQQ1JGQWNKcXNCWGRJWVdaX1lpcFlYNV9GcHhsazc1b1k3TjhadE93eFU2UDZqcWVpbDZIeVhDSlRZWG1UM1FySURVWldZeDVSNXZST0o2MlBBWUxhTldYdmxIeUcwdGRUaHFrclR3SE94OC1wdnFn?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373312+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Ray Tracing Gems II Available Today as Free Digital Download | NVIDIA Technical Blog - NVIDIA Developer",
-    "date": "Wed, 04 Aug 2021 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzBnVENOMS1nbjJOalJTRW5IZ3NPWXVPbEpiMzNoQnJ6UWp0OWtzdlNWWC1pVXBsOWZaWW1tTVEtVDNtRHk1aXFnLTlIdFpOSlRzYVJjOXlZRDhxSkhyY25TZTVoczVKM0FpWXhRZnMxRXV5Nnc3dDdJQmc0OEdUZ3JqeFFpejBzVWVGX2J2Wk9HOWpwQlVmMnBOQQ?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373350+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Rendering in Real Time with Spatiotemporal Blue Noise Textures, Part 2 - NVIDIA Developer",
-    "date": "Fri, 17 Dec 2021 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFpyRnVEbjQ3XzlidDdwcjcyTXVlc0U1MkpFMG9nRzlNSG5sRjdZdlE2XzBCTE1FdjlkWUx5U0tCemlUNHQ1dEJ4Q09uVE5SY2FNaFFySkxnRUhFczRZVjhocDFpUGhpMU0yYWJwZWtZd2dKQnRrZDhEZGJ4STUyQTRhNDc0NTU3OWJYd3N4UVI4QWx1NlJOajkySl9fOUVzZnRwZWI2MA?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373386+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "NVIDIA RTX Neural Rendering Introduces Next Era of AI-Powered Graphics Innovation | NVIDIA Technical Blog - NVIDIA Developer",
-    "date": "Mon, 06 Jan 2025 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA",
-      "RED"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUFJ4TWNXWHFta2dvZVQxMTE1TmNCUUtKR3Q1TElVZzFOTVZkeFA4ZTBKSzY3WExySXBqSFkxZjhwcERwVGlkcS03djN3QnlWRUhrdTJ6VEg5d2M4WGFWUmc1TExNaG1tak8zX0xQU0NLMjVJOXk4U0NWaTRha3VicE1Wa0tWNmFHT3JMcmMxRDA2UF9OWUVOajdwNFhGOWxNUTRfNC1KZDZkVmhDQk9Pb0ctbnBBMUk?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373427+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "LiveSync technology brings D5 real-time rendering to Vectorworks - Architosh",
-    "date": "Fri, 09 Aug 2024 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Architosh",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV3d4bFFtd3hIXzN2cjBzMTBpTEYyeDFTT292R3VmYWNIQ0VUZUcyNUFGR0pzYmVNZ0hsTTc3b2J5VXU4NU1wbkE2OVo1c2lpMUZveWxYRFRacFJpVmMxTkdqamY0UjA4UHhlVXZaMFhLQ09adVFGN0lGOVJSQnhlY01mcVBrODRnU1JrOE1hOTdJdWNWX2pQQXhtNA?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373461+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Video Series: Practical Real-Time Ray Tracing With RTX | NVIDIA Technical Blog - NVIDIA Developer",
-    "date": "Tue, 23 Oct 2018 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Developer",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Jd3RVd0lrazRTQUpUZWEwRElsbDk2c0R5NDVSRDlsWWNfUGFvbUFIV2VqV0hYcERtajZXRGktUXp6MWtMWkZPTXRNSS1VNGQ1aVpid0x5WWZ1dEpHbGlBTG94NExlNHVRQVA5X0ZTZ2V4Z1lORUg4WVBB?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373498+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Chaos Launches Enscape 4.1—New Real-Time Energy Modeling Added - Architosh",
-    "date": "Thu, 08 Aug 2024 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Architosh",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2hiOFVGcEhvemhQV043RlVHVnh2V3NuTDVTOTdnNC1icGlXUTc5em1LV0RvYVoxSTVCRXdpTXVnMXJySkRjaFlXME9kdkF2a1R5Y3NmZTVualc3U0d0X0hPWnpLeHBQaE1heXdDdUNTNUEwdzlJU2ZQOTZmSnBPbHNRZ2tHcnU3U1dEUjJhWEpEbldQZ01ONQ?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373537+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Real-Time Rendering Helps Studio Create Cinematic Battle Between Characters From ‘Diablo Immortal’ - NVIDIA Blog",
-    "date": "Tue, 17 May 2022 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Blog",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3cjRncWtnRU14eHhUTmtxNnR1WDNSWFJXV0VIYUludzlLQ1JYRFI0eFUxMy1DMk9kTkRVZUI0Tk9Hc3ZNVWZMQ25Rc0J4dXZQVDl3a3NMazhNd2NMSF8yZFlXekQ0emFjLXNjMg?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373582+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Trends in Real-Time Rendering - ArchDaily",
-    "date": "Mon, 15 Oct 2018 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "ArchDaily",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hWUh2SlpHRVZHWkN0QkNjcDllTGpKaUdEam5sMVVGUTZyUFJzcDdWTGxCWWhGS1VieHFpSW0yY0pUT1Y0MUJZUUl3QzlVOVpnMllPRGtHSUROaXRKa1U4Z0VHMERJTGk0ZjdSc1A2dw?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373612+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Course on Advances in Real-Time Rendering in Games from SIGGRAPH - 80 Level",
-    "date": "Tue, 18 Aug 2020 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "80 Level",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZFBJd3RyQ0ViRVQ1ZThVMUNTN1A4Z01JVW1sREdON0tGU1AzaklnVjdPbGFPcjFaSVV2dE9SV3pLb2xGaDA1ODlmTDBCNi1IZGF3MVpnTDczV2ZsOXBHUllfakt6MmNaREZtVVVIM1ZJMWM5LWwtZDlFaklqdmNzOTRtTDFIMUNKVERXU1J1REY?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373647+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "How Real-time Rendering Is Changing VFX And Animation Production - Cartoon Brew",
-    "date": "Tue, 29 Aug 2017 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Cartoon Brew",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWZBcnpZdjBXX1ZlUkJBdC04cEtYTDBzOVBxSU5HaGVPZEY1SGNRVVpaYjdZWldUWGxJWU9IZUZHeWNUbEt0NWl5Yy1obHJVRzZqRlpQM0ZSZnlUN1lBMWZtdlNYWEhldzlRbFRHeXFoREJnT1VWNGNUYWkyTDNoM3VFLXRHM2VfYWVzaWRKMXZBUGVhNmNBdmFnWFhEd0hW?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373682+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "DLSS 3.5 Integration in D5 Render Marks New Era of Real-Time Rendering - NVIDIA Blog",
-    "date": "Tue, 19 Dec 2023 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Blog",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeEpXN1c0OS16emJ6TjFQRnRUMldUREtKVGJzZTJpWnc2RGJseXdfRjNxSDROOW9fb3F5eTlNeXlEUURnZmU0T3k3RnpudEpDWmh4NWNhZkU5RnlYOE94QVpELVFtUEdIeDljNkJYMndDN2Z4VkVpbENnTmhBMTROd1JHWmhYUmZiSS1EYm5UVkV3Zw?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373717+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "NVIDIA Advances Real-Time Game Rendering and Simulation With Launch of NVIDIA GameWorks SDK 3.1 - NVIDIA Newsroom",
-    "date": "Mon, 14 Mar 2016 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "NVIDIA Newsroom",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXl3S2lDV3ViQkt3dUVZTFNIS2JVbnMwQmRYdGlCNzc4dllua0RtenBUTUZHbGFmOHhNeS1wcVZUcUo3aVltNUlMN2EyNlhzYl9qTkRkRFcwMEpFVTROR2tyaEwtVTlHM0hiSHRhWElqa2tlSHh1N2hzMGUtVkZ1S0RRY1VNTHpLeXB6VVAwZzBwNVgxUkZRM3VfWVVIdldhekVHQUVCT3RxNS1KWE5FcWNUQWFWRTZocmJ6WC1jMTVMeVIxejlBdVBR?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373757+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "NVIDIA DLSS 5 Adds Real-Time Neural Lighting to Games Raising New Questions - Geeky Gadgets",
-    "date": "Tue, 17 Mar 2026 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Geeky Gadgets",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [
-      "NVIDIA"
-    ],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tZDdpRWRpSXNnNTc2eEh4YnRZNmJRQmZHUmJQcXJDZEg1QTdSMWd5amhTMlc3cXNXRmhCUTBpS3dJNXRwNW5DUlBBWUZnRjR5czNLMmxDRWNDUG4xTVVKLThXMA?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373793+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Enscape and Real-Time Rendering for Architecture Models - Engineering.com",
-    "date": "Fri, 21 Feb 2020 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Engineering.com",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcE1BMHo3TE5DS3dWWTMwQWlrSy1ZNG1rRDF2Yk10WVZZcDBhZGVHNjJ4QXBMb1JDRnl1aVRWNnpQbHRXMXFzOGFSc1UzRjlsWUhPem5UNS1ESzBWREwxby05dElMYmZOQXR6MlNweEc0cVZDNUdpMUNBRGwtN0dqdHI3ZWxZTWhneC1rbw?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373826+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Real-Time Rendering for All of Us - ArchDaily",
-    "date": "Mon, 30 Sep 2019 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "ArchDaily",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sLUt5UlRCMFIwSEFNcXkzRFFtakI5cktDVFBibm5rQWdLUFA1cThzOS1YRWh3emR5dVhITjJlWXNtZ1pSVmVBMXMxNW5INjl2T1RyRkhWY0x5X2VPVVhEN080TmxUZDJjajBGbkwwUjA2TXlq?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373856+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "The Enscape 4 All - Architectural Real-Time Visualization Award is now Open for Submissions - ArchDaily",
-    "date": "Tue, 11 Jun 2024 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "ArchDaily",
-    "categories": [
-      "Virtual Production"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOGJwbUNJc2Z4SzYwdlo5YlV2NThueU1TaWJXME1jQUhjU19ONk5PdHdLTWdPV01lOTdrVldLTjJYbW9qbXluQ1YzWVhHd1Axemo5WmhSY1VKQUpwUXpJX09ONkNkUWVKMHA1TjQ5cWM5dG9sXy01Q19BY2tua3VlUkdaMUlJcHdtNWo2SFktOTByTmh2VHBDT0VjcVluTTdvMWNtbDJJZURQdk9wWnE5cGtmYnYzcFZRaUFxN2V4ZEg?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373906+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Achieve Scalable, Real-time Rendering Performance on Intel® GPUs - Intel",
-    "date": "Tue, 01 Aug 2023 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "Intel",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1JDQmJpeUdGXzc4X2tGZWcwSnh5TllNQWt2ZVpVdGlhNjdYVkR4dDlkVmJQY290RUJBbk9hZmFzdDBaNGMzcmMteXlSM1N6UXhlanpPaUc0RjZtOENpQ016R0E3LVotOXdOTy15UVd2M1hSRkU2UjFtZWlvdjE2V3VSVDh6Qmh2b0R6U2VqYTNYWVpsVVd4NjZiSEgzTlNkZmVVenhKNTNzLUlnTDhucWNCU0lFN0VyTVh0MEtJdw?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373945+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Gallery of Real-Time Rendering for All of Us - 5 - ArchDaily",
-    "date": "Mon, 30 Sep 2019 08:22:28 GMT",
-    "country": "Worldwide",
-    "source": "ArchDaily",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX1hNaFMxaDdGel9EOHp5RVVjS1RJTUJUZEJUZjBYTXczUjdKcFJ6TVRhU2VuSVhvVDhIWEhsV1dKa1JHNHlMRXlPSlF3amVqQWJIamNULXY5UVppUXprNFFkbkFUSzdjQVljaE12VDc1U3R0ZDRNdXVLaHBqYUw5aC0yT3QzZGI1VVYyLUpYOTdNTUI2ekY1M3hiN0tVZkVkdE16eHUwTjl3X1NXV3RPMlJiR0ViQkVXSXBXWUthU1MzZHFfb1ViYm4yUQ?oc=5",
-    "collected_at": "2026-09-12T12:43:10.373978+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Breakthrough AI Technique Enables Real-Time Rendering of Scenes in 3D From 2D Images - SciTechDaily",
-    "date": "Mon, 13 Dec 2021 08:00:00 GMT",
-    "country": "Worldwide",
-    "source": "SciTechDaily",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWThaN1hLaGpvamsyR3ZDREFpVEFuTlpzSHJLQTVFNURqc2JXYmd0Mm5IOVZfN2RtcTFNWmc3MGRSWmZhUXB2X1k5RUFRdmlUbHEwX2xJZlJtcUdvMk02VDBRWGw3QXpaUHIwWkJKTlRTVWZWRmUzUTJodlROdlZQVmZCTzZ1WS1QdzlhY0QxdURpUmlwdGtwRHBLTmQzWG5xRUFXTWpPUHhBUzFVeTF3?oc=5",
-    "collected_at": "2026-09-12T12:43:10.374016+00:00",
-    "search_keyword": "real-time rendering"
-  },
-  {
-    "title": "Ditch the Wait with Real-Time Rendering - ArchDaily",
-    "date": "Mon, 18 Jun 2018 07:00:00 GMT",
-    "country": "Worldwide",
-    "source": "ArchDaily",
-    "categories": [
-      "Real-time Rendering"
-    ],
-    "technologies": [],
-    "summary": "公開RSSで検出された関連情報。詳細は元記事を確認してください。",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hQlVwSFFkMVJpY19Ia0Q3VlpSeWdvVUxWZkMtY1IwelZieXpzaEJpUl9aMDdTZXZaVjdlV1ZQNF85QTJHbUNYeDlSYzJVNXc0SVhQa2NCVWVZbXNVMzJuVkhFWWdTR3B5aUIyMFFEN3BTSzgxSjZ4MzIxLTY?oc=5",
-    "collected_at": "2026-09-12T12:43:10.374046+00:00",
     "search_keyword": "real-time rendering"
   }
 ]
